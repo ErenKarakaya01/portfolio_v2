@@ -1,45 +1,12 @@
-<h2 align="center">
-  Portfolio Website - v2.0<br/>
-  <a href="https://605a847f.portfolio-v2-3ol.pages.dev/" target="_blank">Portfolio</a>
-</h2>
-<div align="center">
-  <img alt="Demo" src="./Images/readme-img1.png" />
-</div>
+# Eren Karakaya — Portfolio
 
-<br/>
+A bilingual, static-rendered Next.js portfolio with Motion for React. The project and biography copy are maintained in `app/content.ts`. The POS example uses fictional data and runs entirely in the browser.
 
-## Built With
+```sh
+npm ci
+npm run dev
+npm run build
+npm run typecheck
+```
 
-My personal <a href="https://605a847f.portfolio-v2-3ol.pages.dev/" target="_blank">portfolio</a> which features some of my github projects as well as my resume and technical skills.<br/>
-
-This project was built using these technologies.
-
-- React.js
-- Node.js
-- Express.js
-- CSS3
-- VsCode
-
-## Features
-
-**📖 Multi-Page Layout**
-
-**🎨 Styled with React-Bootstrap and Css with easy to customize colors**
-
-**📱 Fully Responsive**
-
-## Getting Started
-
-Clone down this repository. You will need `node.js` and `git` installed globally on your machine.
-
-## 🛠 Installation and Setup Instructions
-
-1. Installation: `npm install`
-
-2. In the project directory, you can run: `npm start`
-
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
-The page will reload if you make edits.
-
-
+The public CV PDFs in `public/cv` use only LinkedIn and GitHub for contact. Deploy via the Next.js preset in Vercel. No environment variables are needed.
